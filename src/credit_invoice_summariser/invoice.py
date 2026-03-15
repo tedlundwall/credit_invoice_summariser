@@ -5,7 +5,7 @@ import tabula
 
 
 def select_path():
-    pdf_dir = "D:/Git/credit_invoice_summariser/data/raw"
+    pdf_dir = "D:/Git/credit_invoice_summariser/data/raw"  # todo: remove hardcoded path
     # pdf_dir = filedialog.askdirectory()
     pdf_paths = glob.glob(pdf_dir + "/*.pdf")
     pdf_paths = [pdf_path.replace("\\", "/") for pdf_path in pdf_paths]

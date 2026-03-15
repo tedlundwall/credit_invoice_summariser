@@ -22,7 +22,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='main',
+    name='read_invoice',
     debug=[],
     bootloader_ignore_signals=False,
     strip=False,
